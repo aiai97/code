@@ -1,6 +1,6 @@
 import { useCallback, useState } from 'react';
 
-import { shuffle } from '@/utils';
+// import { shuffle } from '@/utils';
 
 import Search from './Search';
 
@@ -14,7 +14,7 @@ const allUsers = [
 
 interface DemoProps {}
 
-export default function Demo({}: DemoProps) {
+export default function CallbackDemo({}: DemoProps) {
   const [users, setUsers] = useState(allUsers);
 
   const handleSearch = useCallback(

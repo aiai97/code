@@ -4,7 +4,7 @@ import { initialItems } from './utils';
 
 interface DemoProps {}
 
-function Demo({}: DemoProps) {
+function MemoDemo({}: DemoProps) {
   const [count, setCount] = useState(0);
   const [items] = useState(initialItems);
 
@@ -24,4 +24,4 @@ function Demo({}: DemoProps) {
   );
 }
 
-export default Demo;
+export default MemoDemo;

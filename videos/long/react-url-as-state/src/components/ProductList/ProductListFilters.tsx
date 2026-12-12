@@ -7,6 +7,7 @@ import { useProductFilters } from '@/hooks/useProductFilters';
 export default function ProductListFilters() {
   const { search, category, maxPrice, setFilters } = useProductFilters();
 
+  // todo
   const [localSearch, setLocalSearch] =
     useState<ProductFilters['search']>(search);
   const debouncedSearch = useDebounce(localSearch);
