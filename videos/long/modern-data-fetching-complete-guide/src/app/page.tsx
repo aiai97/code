@@ -14,7 +14,7 @@ export default function Home() {
       {/* <FetchExample1 /> */}
       {/* <FetchExample2 /> */}
       <Suspense fallback={<div>Loading...</div>}>
-        <FetchExample3 />
+        <FetchExample1/>
       </Suspense>
     </main>
   );
