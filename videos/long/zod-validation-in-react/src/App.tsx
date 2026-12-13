@@ -3,7 +3,7 @@ import { useForm } from 'react-hook-form';
 import { z } from 'zod';
 
 const userFormSchema = z.object({
-  firstName: z.string().nullish(),
+  firstName: z.string().nullish(), // null/undefined is allowed
   email: z.string().email(),
   profileUrl: z.string().url(),
   age: z.number().min(1),

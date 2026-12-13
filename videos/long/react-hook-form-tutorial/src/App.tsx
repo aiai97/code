@@ -14,7 +14,7 @@ const App = () => {
     register,
     handleSubmit,
     setError,
-    formState: { errors, isSubmitting },
+    formState: { errors, isSubmitting }, // show errors & loading state
   } = useForm<FormFields>({
     defaultValues: {
       email: "test@email.com",
