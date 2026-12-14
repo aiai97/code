@@ -11,10 +11,10 @@ export default function Demo() {
   const [title, setTitle] = useState("");
 
   const { data: todos, isLoading } = useQuery({
-    queryKey: ["todos", { search }],
+    queryKey: ["todos", { search }], // when the query key changes, the query will be refetched
     queryFn: () => fetchTodos(search),
-    staleTime: Infinity,
-    cacheTime: 0,
+    staleTime: 50,
+    cacheTime: 1000,
   });
 
   const { mutateAsync: addTodoMutation } = useMutation({

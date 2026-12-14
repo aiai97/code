@@ -8,12 +8,24 @@ import ProfilePage from './pages/ProfilePage';
 import ProfilesPage from './pages/ProfilesPage';
 
 import './index.css';
+import ProductPages from './pages/ProductPages';
+import ProductPage from './pages/ProductPage';
 
 const router = createBrowserRouter([
   {
     path: '/',
     element: <HomePage />,
     errorElement: <NotFoundPage />,
+  },
+  {
+    path: '/products',
+    element: <ProductPages />,
+    children: [
+      {
+        path: '/products/:productId',
+        element: <ProductPage />,
+      }
+    ]
   },
   {
     path: '/profiles',
